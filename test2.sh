@@ -1,0 +1,15 @@
+python train_emotion_classifier.py \
+  --train_file data/empatheticdialogues/sft_with_emotion/train.json \
+  --validation_file data/empatheticdialogues/sft_with_emotion/valid.json \
+  --output_dir saved/emotion/pair_t5base \
+  --model_size base \
+  --num_labels 32 \
+  --per_device_train_batch_size 8 \
+  --per_device_eval_batch_size 8 \
+  --learning_rate 2e-5 \
+  --weight_decay 1e-2 \
+  --num_train_epochs 3 \
+  --response_dropout_prob 0.2 \
+  --no_response_token "[NO_RESPONSE]" \
+  --save_strategy best_macro_f1 \
+  --seed 42
