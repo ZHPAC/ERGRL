@@ -30,16 +30,4 @@ bash run_dialog_ppo1.sh
 bash run_dialog_eval.sh
 ```
 
-## Citation
-If you find our work useful for your research, please kindly cite our paper. Thanks!
-```
-@ARTICLE{ma2025emprl,
-  author={Ma, Hui and Zhang, Bo and Xu, Bo and Wang, Jian and Lin, Hongfei and Sun, Xiao},
-  journal={IEEE Transactions on Affective Computing}, 
-  title={Empathy Level Alignment via Reinforcement Learning for Empathetic Response Generation}, 
-  year={2025},
-  volume={},
-  number={},
-  pages={1-12},
-  doi={10.1109/TAFFC.2025.3544594}}
-```
+
